@@ -45,3 +45,8 @@ logs.txt
 # IDE
 .vscode/
 .idea/
+
+# Installers
+*.pkg
+*.dmg
+*.exe
